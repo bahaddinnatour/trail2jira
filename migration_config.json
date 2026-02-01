@@ -1,0 +1,12 @@
+{
+  "testrail_project_id": 1,
+  "testrail_project_name": "Temenos-Core Banking",
+  "testrail_projects": [
+    {
+      "id": 1,
+      "name": "Temenos-Core Banking"
+    }
+  ],
+  "jira_project_key": null,
+  "jira_project_name": null
+}

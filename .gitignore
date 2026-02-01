@@ -1,0 +1,10 @@
+/.vscode
+/testrail-api-master
+/testrail-api-master.zip
+/venv
+/__pycache__
+migration_mapping.json
+config.json
+attachments
+testrail_backup_20260127_142627.db
+venv.zip
